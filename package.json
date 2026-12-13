@@ -29,11 +29,11 @@
     "packages/*"
   ],
   "devDependencies": {
-    "miniflare": "5.20260907.0-alpha",
-    "playwright": "1.62.1",
-    "tsx": "^4.23.13",
+    "miniflare": "5.20261208.0",
+    "playwright": "1.65.2",
+    "tsx": "^4.23.15",
     "typescript": "^5.0.0",
-    "wrangler": "^4.83.0"
+    "wrangler": "^4.173.0"
   },
   "overrides": {
     "browserslist": "4.29.0",
